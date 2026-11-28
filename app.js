@@ -9110,7 +9110,7 @@ function printEmojis(emojis) {
     if(INPUT.value.trim() == "") return;
     if (!emojis.length) return;
 
-    for (let i = 0; i < MAX_CARDS - 1; i++) {
+    for (let i = 0; i < MAX_CARDS; i++) {
         CARD_BOX.innerHTML += `
         <div class="card">
                 <div class="emoji">${emojis[i].emoji}</div>
