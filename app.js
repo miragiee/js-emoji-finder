@@ -9107,6 +9107,7 @@ const MAX_CARDS = 20;
 function printEmojis(emojis) {
     CARD_BOX.innerHTML = ''
 
+    if(INPUT.value.trim() == "") return;
     if (!emojis.length) return;
 
     for (let i = 0; i < MAX_CARDS - 1; i++) {
